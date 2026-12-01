@@ -20,6 +20,8 @@ env:
   # --accept includes 403/429 since many destinations (mathworks, hilton, doi.org,
   #   slack invites) reject lychee's user-agent rather than the link being broken
   # --insecure: lychee (and sphinx) hit SSL cert issues on INCF URLs
+  # --exclude nwbexplorer.v2.opensourcebrain.org: its JupyterHub login sends
+  #   automated clients around a /hub/ -> /hub/login redirect loop
   LYCHEE_ARGS: >-
     --verbose
     --no-progress
@@ -27,6 +29,7 @@ env:
     --accept '200..=299,403,429'
     --max-retries 2
     --insecure
+    --exclude '^https://nwbexplorer\.v2\.opensourcebrain\.org'
 
 jobs:
   # Blocking check on the content files a pull request adds or edits.
@@ -54,7 +57,12 @@ jobs:
         if: steps.changed.outputs.files != ''
         uses: lycheeverse/lychee-action@v2
         with:
-          args: ${{ env.LYCHEE_ARGS }} ${{ steps.changed.outputs.files }}
+          # Files the pull request adds under static/ are not on the live site
+          # until it merges, so links to them are checked against this checkout.
+          args: >-
+            ${{ env.LYCHEE_ARGS }}
+            --remap 'https://neurodatawithoutborders\.github\.io/(images|css|js|branding)/ file://${{ github.workspace }}/static/$1/'
+            ${{ steps.changed.outputs.files }}
           fail: true
 
   # Advisory sweep of every content file. Archived event pages carry dead links
