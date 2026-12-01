@@ -1488,9 +1488,9 @@ ol.custom-ordered-list li::before {
 }
 
 .tool-rows--compact .tool-row__logo {
-  flex-basis: 48px;
-  width: 48px;
-  height: 48px;
+  flex-basis: 60px;
+  width: 60px;
+  height: 60px;
 }
 
 .content .tool-rows--compact .tool-row__title {
