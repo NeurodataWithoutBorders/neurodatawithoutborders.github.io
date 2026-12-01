@@ -1,9 +1,10 @@
-baseURL: https://neurodatawithoutborders.github.io/
+baseURL: https://nwb.org/
 languageCode: en
 title: Neurodata Without Borders
 
 # Build Settings
 buildFuture: true
+enableRobotsTXT: true
 
 # Pagination
 pagination:
