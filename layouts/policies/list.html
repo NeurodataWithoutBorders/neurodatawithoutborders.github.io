@@ -29,7 +29,11 @@
                     </div>
                     <div>
                         {{ if .heading }}
-                        <a href="{{ .link }}" class="inter-600 text-16 blue nav-link">{{ .heading | markdownify }}</a>
+                        {{ with .link }}
+                        <a href="{{ . }}" class="inter-600 text-16 blue nav-link">{{ $p.heading | markdownify }}</a>
+                        {{ else }}
+                        <span class="inter-600 text-16 dark-900">{{ $p.heading | markdownify }}</span>
+                        {{ end }}
                         {{ end }}
                         <div class="{{ with .content }}pt-1{{ end }}">
                             <div class="softwareSectA">
@@ -43,7 +47,11 @@
                                     <img src="{{ .icon }}" alt="" width="20">
                                 </div>
                                 <div>
-                                    <a href="{{ .link }}" class="inter-600 text-16 blue nav-link">{{ .heading | markdownify }}</a>
+                                    {{ with .link }}
+                                    <a href="{{ . }}" class="inter-600 text-16 blue nav-link">{{ $params.heading | markdownify }}</a>
+                                    {{ else }}
+                                    <span class="inter-600 text-16 dark-900">{{ $params.heading | markdownify }}</span>
+                                    {{ end }}
                                     <p class="inter-400 text-16 dark-700 mb-0 softwareSectA pt-1">{{ .content | markdownify }}</p>
                                 </div>
                             </div>

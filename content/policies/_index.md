@@ -32,11 +32,6 @@ section:
               a review working group (RWG) to provide guidance and a formal
               framework for RWG members.
             link: "https://docs.google.com/document/d/1XflTt24Sutf4EbIxGk2h0o5i5U3WBDXR5nr_Mju-LkM/edit?usp=sharing"
-          - heading: Versioning Guidelines
-            icon: /images/v-guidelines.png
-            content: Requirements and strategy for versioning namespaces for the NWB core
-              schema and extensions
-            link: "https://docs.google.com/document/d/1UQfN7jg8TDIkWlUg3k3yGhz9RfxqXkGoVpQPIh9Tgz0/edit?usp=sharing"
   - title: NWB Technical Advisory Board
     list:
       - items:
@@ -51,10 +46,6 @@ section:
             icon: /images/nwb-release.png
             content: General release cycle for the NWB and HDMF software and schema
             link: "https://docs.google.com/document/d/19eWuTKFKwWdTrA9Zhh8Qc46SHYikPeI4XiWiIyYy87U/edit?usp=sharing"
-          - heading: NWB and HDMF Versioning and Compatibility
-            icon: /images/nwb-cap.png
-            content: Standard practices for versioning and maintaining compatibility between
-              different versions of the NWB and HDMF software and schema
           - heading: NWB Management Process for Software and Schema Issues
             icon: /images/nwb-schema.png
             content: Standard process for management of issues on core NWB software and
@@ -69,43 +60,42 @@ section:
             link: "https://nwbinspector.readthedocs.io/en/dev/best_practices/best_practices_index.html"
   - title: Project-specific Policies
     list:
-      - subtitle: ""
+      - subtitle: Current grant
         items:
-          - heading: Project title
-            icon: /images/p-title.png
-            content: Advancing Standardization of Neurophysiology Data Through Dissemination
+          - heading: Advancing Standardization of Neurophysiology Data Through Dissemination
               of NWB
-          - heading: Award number
-            icon: /images/a-number.png
+            icon: /images/p-title.png
+            content: NIH award U24NS120057
+            link: "https://reporter.nih.gov/search/TZAZm50FMEia3LL8sRu9xw/project-details/11031355"
+          - heading: DataJoint and NWB Roadmap (external)
+            icon: /images/r-docs.png
             content: >-
-              [NWB U24: User Selection and Prioritization Plan](/): Process by
-              which users, developers, issues, and tools are selected for
-              support for NWB training and integration as part of the NIH
-              project “Advancing Standardization of Neurophysiology Data Through
-              Dissemination of NWB” 
-
-              [DataJoint / NWB Roadmap (external)](/):  **DataJoint** and **NWB** are two neuroinformatics initiatives in active development. The projects develop independently yet they have complementary aims and overlapping user communities. This document establishes key processes for coordinating development and communications in order to promote integration and interoperability across the two ecosystems.
-          - heading: Previous grants
+              **DataJoint** and **NWB** are two neuroinformatics initiatives in
+              active development. The projects develop independently yet they have
+              complementary aims and overlapping user communities. This document
+              establishes key processes for coordinating development and
+              communications in order to promote integration and interoperability
+              across the two ecosystems. DataJoint has since retired the roadmap
+              from its documentation, so this links to the archived copy.
+            link: "https://github.com/datajoint/datajoint-docs/blob/78989f851ca42550d210d1cbb9a7c7cef5ba4a15/src/partnerships/nwb.md"
+      - subtitle: Previous grant
+        items:
+          - heading: "NWB: A Data Standard and Software Ecosystem for Neurophysiology"
             icon: /images/p-grants.png
-            content: Collection of additional guidelines on common best practices to
-              facilitate consistent use of the NWB standard and help avoid
-              common problems and most effectively leverage the NWB data
-              standard and its ecosystem of software tools.
-            nested_list:
-              - heading: Project title
-                icon: /images/p-title.png
-                content: "NWB: A Data Standard and Software Ecosystem for Neurophysiology"
-              - heading: Award number
-                icon: /images/a-number.png
-                content: 5R24MH116922
-              - heading: Related documents
-                icon: /images/r-docs.png
-                content: "[NWB Development Plan](/)"
+            content: NIH award R24MH116922
+            link: "https://reporter.nih.gov/search/39Cu1-L5zUap7i3X41dBTA/project-details/9582696"
   - title: Community Policies
     list:
       - items:
           - heading: Code of Conduct
             icon: /images/policies-code.png
+            content: The Contributor Covenant code of conduct for the NWB software
+              projects. NWB events also follow the [event code of
+              conduct](/code_of_conduct/).
+            link: "https://github.com/NeurodataWithoutBorders/pynwb/blob/dev/.github/CODE_OF_CONDUCT.rst"
           - heading: Contributing Guidelines
             icon: /images/contribution.png
+            content: How to report bugs, request features, and contribute code and
+              documentation to NWB software.
+            link: "https://pynwb.readthedocs.io/en/stable/contributing.html"
 ---
